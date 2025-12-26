@@ -1,0 +1,20 @@
+.header{
+    width: 100%;
+    background: yellow;
+    height: 150px;
+}
+.left section{
+    width: 250px;
+    float: left;
+    height: 400px;
+    background: orchid;
+
+}
+.rightsection{
+    width: 150px;
+    float: left;
+    height: 400px;
+    background: green;
+
+
+}
