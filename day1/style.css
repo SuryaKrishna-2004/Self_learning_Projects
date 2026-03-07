@@ -1,0 +1,33 @@
+button{
+    background: greenyellow;
+    color: aliceblue;
+}
+#para1{
+    color: rgb(188, 113, 16);
+}
+#para2{
+    color: chocolate;
+}
+.content{
+    color: darkblue;
+}
+.outerbox{
+    width: 200px;
+    height: 300px;
+    background:gray;
+    padding-left: 70px;
+    padding-top: 80px;
+    border: 2px solid;
+    border-color: brown;
+}
+.box{
+
+    margin-left: 50px;
+    margin-top: 60px;
+}
+.innerdiv{
+        margin: 10px;
+    background: burlywood;
+    width: 100px;
+    height: 100px;;
+}
